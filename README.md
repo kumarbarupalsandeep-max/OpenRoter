@@ -10,6 +10,7 @@ OpenRouter ek **AI API gateway** hai. Iske through developer ek common API se ka
 4. [React + Node.js Practical Integration](docs/04-react-nodejs-integration.md)
 5. [Security, Pricing aur Production Checklist](docs/05-security-pricing-production.md)
 6. [Enterprise Use Cases aur Learning Roadmap](docs/06-enterprise-use-cases-roadmap.md)
+7. [Visual Learning Guide - Theory, Diagrams aur Examples](docs/07-visual-learning-guide.md)
 
 ## OpenRouter kya karta hai?
 
@@ -26,6 +27,22 @@ Selected AI Model / Provider
    |
 AI Response
 ```
+
+## Visual learning preview
+
+### OpenRouter architecture
+
+![OpenRouter architecture](assets/openrouter-architecture.svg)
+
+### Request lifecycle
+
+![Request lifecycle](assets/request-lifecycle.svg)
+
+### Model selection concept
+
+![Model selection](assets/model-selection.svg)
+
+More explanations and Mermaid diagrams: [Visual Learning Guide](docs/07-visual-learning-guide.md)
 
 ## Official links
 
